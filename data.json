@@ -1,5 +1,5 @@
 {
-  "updated": "27.12.2026 • 20:05 МСК",
+  "updated": "27.12.2026 • 20:10 МСК",
   "people": [
     {
       "id": "mark",
@@ -5069,6 +5069,413 @@
   ],
   "docs": [
     {
+      "id": "kra-family-1935",
+      "title": "Метрическая запись семьи Ивана и Екатерины, 1935",
+      "branches": [
+        "kra"
+      ],
+      "yearLabel": "1935",
+      "archive": "ДАІФО / FamilySearch",
+      "citation": "631-13-90, DGS 124413509, кадр195, №19",
+      "summary": "Рождение ребёнка подтверждает семейную пару: Иван Кравчук, сын Юрка и Анны Хмиляк, Екатерина Садула, дочь Романа и Анны Цурий, земледельцы Болохова.",
+      "transcription": "Рождение ребёнка подтверждает семейную пару: Иван Кравчук, сын Юрка и Анны Хмиляк, Екатерина Садула, дочь Романа и Анны Цурий, земледельцы Болохова.",
+      "status": "documented",
+      "type": "metric",
+      "links": [
+        {
+          "label": "Оригинал / источник",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-H7RK-KSZZ-L?view=explore&groupId=TH-7718-158089-63263-36&lang=en"
+        }
+      ],
+      "personIds": [
+        "ivan-krav",
+        "kateryna-sadula",
+        "yurko",
+        "anna-khmil",
+        "roman-sadula",
+        "anna-curij"
+      ],
+      "placeIds": [
+        "bolokhov"
+      ],
+      "new": true
+    },
+    {
+      "id": "kra-yurko-1911",
+      "title": "Рождение Юрия Кравчука (другая линия)",
+      "branches": [
+        "kra"
+      ],
+      "yearLabel": "27.08.1911",
+      "archive": "ДАІФО / FamilySearch",
+      "citation": "631-13-90, DGS 124413509, кадр141, №32",
+      "summary": "Болохов, дом №73. Крещён 2 сентября. Georgius, сын Михаила (сына Теодора и Ирины Купин) и Елены Сенюры (дочери Андрея и Екатерины Садулы). Это отдельный Юрий, не доказанный эмигрант.",
+      "transcription": "Болохов, дом №73. Крещён 2 сентября. Georgius, сын Михаила (сына Теодора и Ирины Купин) и Елены Сенюры (дочери Андрея и Екатерины Садулы). Это отдельный Юрий, не доказанный эмигрант.",
+      "status": "documented",
+      "type": "metric",
+      "links": [
+        {
+          "label": "Оригинал / источник",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-M7RV-K99C-R2?view=explore&groupId=TH-7718-158089-63263-36&lang=en"
+        }
+      ],
+      "personIds": [
+        "yurko-kra-1911",
+        "michael-kra-elder",
+        "helena-seniura",
+        "teodor-kra",
+        "elena-cupyn"
+      ],
+      "placeIds": [
+        "bolokhov"
+      ],
+      "new": true
+    },
+    {
+      "id": "kra-theodor-1903",
+      "title": "Рождение Теодора Кравчука",
+      "branches": [
+        "kra"
+      ],
+      "yearLabel": "22.04.1903",
+      "archive": "ДАІФО / FamilySearch",
+      "citation": "631-13-90, DGS 124413509, кадр106, №11",
+      "summary": "Болохов, дом №28, крещён 24 апреля. Отец Илья, сын Теодора и Ирины Купин, мать Анастасия. Принадлежность к той же семье вероятна по именам родителей; девичья фамилия Анастасии не установлена.",
+      "transcription": "Болохов, дом №28, крещён 24 апреля. Отец Илья, сын Теодора и Ирины Купин, мать Анастасия. Принадлежность к той же семье вероятна по именам родителей; девичья фамилия Анастасии не установлена.",
+      "status": "documented",
+      "type": "metric",
+      "links": [
+        {
+          "label": "Оригинал / источник",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-37RV-GRD7-D?view=explore&groupId=TH-7718-158089-63263-36&lang=en"
+        }
+      ],
+      "personIds": [
+        "theodor-kra-1903",
+        "elias-kra",
+        "teodor-kra",
+        "elena-cupyn"
+      ],
+      "placeIds": [
+        "bolokhov"
+      ],
+      "new": true
+    },
+    {
+      "id": "dvi-gato-alphabet-1865",
+      "title": "Алфавит политических преступников, 1865",
+      "branches": [
+        "dvi"
+      ],
+      "yearLabel": "1865",
+      "archive": "ГАТО",
+      "citation": "Ф.3, оп.36, д.313, 233 л.",
+      "summary": "Официальная каталожная карточка. Это перспективное дело для проверки буквы Д (Двилис/Двилев) и С (Сурплис), но сканы пока не прочитаны. Не следует считать результат подтверждённым.",
+      "transcription": "Официальная каталожная карточка. Это перспективное дело для проверки буквы Д (Двилис/Двилев) и С (Сурплис), но сканы пока не прочитаны. Не следует считать результат подтверждённым.",
+      "status": "probable",
+      "type": "research",
+      "links": [
+        {
+          "label": "Оригинал / источник",
+          "url": "https://archtomsk.tomica.ru/object/995886"
+        },
+        {
+          "label": "ГАТО 270-1-1, партия №61",
+          "url": "https://archtomsk.tomica.ru/object/1345058"
+        },
+        {
+          "label": "ГАТО 270-1-5",
+          "url": "https://archtomsk.tomica.ru/object/1345066"
+        }
+      ],
+      "personIds": [],
+      "placeIds": [],
+      "new": true
+    },
+    {
+      "id": "dvi-tobolsk-35-review",
+      "title": "Тобольский архив: проверка дела 35",
+      "branches": [
+        "dvi"
+      ],
+      "yearLabel": "1864–1867",
+      "archive": "Государственный архив в г. Тобольске / FamilySearch",
+      "citation": "Ф.154, оп.25, д.35, DGS 007572418, позиция 4, кадры 368–600",
+      "summary": "Все 233 цифровых кадра просмотрены. Антон Двилис с Саломеей, Вероникой и сёстрами не установлен. Найдены другие Антоны, отличающиеся именованием, составом семьи и назначением. Оригинальные неоцифрованные листы не считались просмотренными.",
+      "transcription": "Все 233 цифровых кадра просмотрены. Антон Двилис с Саломеей, Вероникой и сёстрами не установлен. Найдены другие Антоны, отличающиеся именованием, составом семьи и назначением. Оригинальные неоцифрованные листы не считались просмотренными.",
+      "status": "probable",
+      "type": "research",
+      "links": [
+        {
+          "label": "Оригинал / источник",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9XS-B37R"
+        },
+        {
+          "label": "Последний кадр дела",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99XS-B7VB"
+        }
+      ],
+      "personIds": [],
+      "placeIds": [
+        "kaunas"
+      ],
+      "new": true
+    },
+    {
+      "id": "kra-yuri-letter-2010",
+      "title": "Письмо Юрия Кравчука в газете «Свобода»",
+      "branches": [
+        "kra"
+      ],
+      "yearLabel": "25.06.2010",
+      "archive": "Свобода",
+      "citation": "№26, стр.7",
+      "summary": "Письмо подписано Юрием Кравчуком из Уилмингтона (Делавэр). Имя и город совпадают; это не отдельное доказательство родства.",
+      "transcription": "Письмо подписано Юрием Кравчуком из Уилмингтона (Делавэр). Имя и город совпадают; это не отдельное доказательство родства.",
+      "status": "probable",
+      "type": "other",
+      "links": [
+        {
+          "label": "Оригинал / источник",
+          "url": "https://archive.svoboda-news.com/wp-content/uploads/Svoboda-2010-26.pdf#page=7"
+        }
+      ],
+      "personIds": [
+        "george-us-kra"
+      ],
+      "placeIds": [],
+      "new": true
+    },
+    {
+      "id": "kra-yuri-obit-2016",
+      "title": "Некролог Юрия (George) Кравчука",
+      "branches": [
+        "kra"
+      ],
+      "yearLabel": "02.10.2016",
+      "archive": "The News Journal",
+      "citation": "Wilmington, Delaware; 02.10.2016",
+      "summary": "George Krawczuk, уроженец Украины, родился 16.02.1933, умер 28.09.2016. Эмигрировал с родителями, жил в Делавэре, неоднократно посещал Украину. Совпадение семьи очень вероятно; первичный документ о рождении не найден.",
+      "transcription": "George Krawczuk, уроженец Украины, родился 16.02.1933, умер 28.09.2016. Эмигрировал с родителями, жил в Делавэре, неоднократно посещал Украину. Совпадение семьи очень вероятно; первичный документ о рождении не найден.",
+      "status": "probable",
+      "type": "other",
+      "links": [
+        {
+          "label": "Оригинал / источник",
+          "url": "https://www.legacy.com/us/obituaries/delawareonline/name/george-krawczuk-obituary?id=14878358"
+        }
+      ],
+      "personIds": [
+        "george-us-kra"
+      ],
+      "placeIds": [],
+      "new": true
+    },
+    {
+      "id": "kra-de-cemetery",
+      "title": "Реестр кладбища Cathedral Cemetery",
+      "branches": [
+        "kra"
+      ],
+      "yearLabel": "1990–1992",
+      "archive": "Catholic Cemeteries, Inc. / Interment",
+      "citation": "Уилмингтон, Делавэр; секция L, блок 7, участок 6",
+      "summary": "John Krawczuk (16.02.1907–11.12.1992) и Kateryna Krawczuk (ум. 22.06.1990) погребены рядом. Полная дата Ивана совпадает с метрикой Болохова.",
+      "transcription": "John Krawczuk (16.02.1907–11.12.1992) и Kateryna Krawczuk (ум. 22.06.1990) погребены рядом. Полная дата Ивана совпадает с метрикой Болохова.",
+      "status": "documented",
+      "type": "other",
+      "links": [
+        {
+          "label": "Оригинал / источник",
+          "url": "https://interment.net/data/us/de/newcastle/cathedral-cemetery/records-kor-kzy.htm"
+        }
+      ],
+      "personIds": [
+        "ivan-krav",
+        "kateryna-sadula"
+      ],
+      "placeIds": [],
+      "new": true
+    },
+    {
+      "id": "kra-kateryna-obit-1990",
+      "title": "Некролог Екатерины Кравчук",
+      "branches": [
+        "kra"
+      ],
+      "yearLabel": "08.08.1990",
+      "archive": "Свобода",
+      "citation": "№150, стр. 4",
+      "summary": "Умерла 22 июня 1990 года в Уилмингтоне; уроженка Завадки Калушского повета, 1912 года рождения; член Украинского народного союза с 1949. Муж Иван и четверо сыновей. Совпадение с метрической записью и браком очень убедительно. Год вступления не равнозначен году иммиграции.",
+      "transcription": "Умерла 22 июня 1990 года в Уилмингтоне; уроженка Завадки Калушского повета, 1912 года рождения; член Украинского народного союза с 1949. Муж Иван и четверо сыновей. Совпадение с метрической записью и браком очень убедительно. Год вступления не равнозначен году иммиграции.",
+      "status": "documented",
+      "type": "other",
+      "links": [
+        {
+          "label": "Оригинал / источник",
+          "url": "https://archive.svoboda-news.com/wp-content/uploads/Svoboda-1990-150.pdf#page=4"
+        }
+      ],
+      "personIds": [
+        "kateryna-sadula",
+        "ivan-krav",
+        "george-us-kra"
+      ],
+      "placeIds": [],
+      "new": true
+    },
+    {
+      "id": "kra-mykhailo-mar-1928",
+      "title": "Брак Михаила Кравчука и Анастасии Дурыбы",
+      "branches": [
+        "kra"
+      ],
+      "yearLabel": "14.02.1928",
+      "archive": "ДАІФО / FamilySearch",
+      "citation": "631-13-94, DGS 124413565, кадр 157, №6",
+      "summary": "Жених Михаил Кравчук, 24, сын Юрка и Анны Хмиляк, Болохов, дом №28. Невеста Анастасия Дурыба, 21, дочь Теодора Дурыбы и Параскевы Манич, Завадка, дом №124. Оба греко-католики, земледельцы, первый брак.",
+      "transcription": "Жених Михаил Кравчук, 24, сын Юрка и Анны Хмиляк, Болохов, дом №28. Невеста Анастасия Дурыба, 21, дочь Теодора Дурыбы и Параскевы Манич, Завадка, дом №124. Оба греко-католики, земледельцы, первый брак.",
+      "status": "documented",
+      "type": "metric",
+      "links": [
+        {
+          "label": "Оригинал / источник",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-37RV-GR6J-T?view=explore&groupId=TH-7718-158089-64561-85&lang=en"
+        }
+      ],
+      "personIds": [
+        "mykhailo",
+        "anastasia-dur",
+        "yurko",
+        "anna-khmil",
+        "teodor-dur",
+        "paraskeva-man"
+      ],
+      "placeIds": [
+        "bolokhov",
+        "zavadka"
+      ],
+      "new": true
+    },
+    {
+      "id": "kra-kateryna-1912",
+      "title": "Рождение Екатерины Садулы",
+      "branches": [
+        "kra"
+      ],
+      "yearLabel": "27.12.1912",
+      "archive": "ДАІФО / FamilySearch",
+      "citation": "631-13-93а, DGS 124414585, кадр 24, №109",
+      "summary": "Завадка, дом №212. Родилась 27.12, крещена 30.12. Romanus Sadula сын Philippi и Catharinae Bihun; Anna дочь Georgii Curij и Irenae Tychan. Земледельцы. Кумовья: Joannes Melnyk и Anastasia, супруга Joannis Duryba.",
+      "transcription": "Завадка, дом №212. Родилась 27.12, крещена 30.12. Romanus Sadula сын Philippi и Catharinae Bihun; Anna дочь Georgii Curij и Irenae Tychan. Земледельцы. Кумовья: Joannes Melnyk и Anastasia, супруга Joannis Duryba.",
+      "status": "documented",
+      "type": "metric",
+      "links": [
+        {
+          "label": "Оригинал / источник",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-37RV-GTFZ-B?view=explore&groupId=TH-7718-158089-92829-69&lang=en"
+        }
+      ],
+      "personIds": [
+        "kateryna-sadula",
+        "roman-sadula",
+        "anna-curij",
+        "philip-sadula",
+        "catharina-bihun-sadula",
+        "georg-curij",
+        "irena-tychan"
+      ],
+      "placeIds": [
+        "zavadka"
+      ],
+      "new": true
+    },
+    {
+      "id": "kra-ivan-birth-1907",
+      "title": "Рождение Ивана Кравчука",
+      "branches": [
+        "kra"
+      ],
+      "yearLabel": "16.02.1907",
+      "archive": "ДАІФО / FamilySearch",
+      "citation": "631-13-90, DGS 124413509, кадр 123, №9",
+      "summary": "Болохов, дом №28. Joannes, отец Georgius Krawczuk, сын Theodorus и Irena Cuipyn; мать Anna, дочь Michael Chmylak и Helena. Родной брат Михаила (1903).",
+      "transcription": "Болохов, дом №28. Joannes, отец Georgius Krawczuk, сын Theodorus и Irena Cuipyn; мать Anna, дочь Michael Chmylak и Helena. Родной брат Михаила (1903).",
+      "status": "documented",
+      "type": "metric",
+      "links": [
+        {
+          "label": "Оригинал / источник",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-H7RK-KSZZ-Z?view=explore&groupId=TH-7718-158089-63263-36&lang=en"
+        }
+      ],
+      "personIds": [
+        "ivan-krav",
+        "yurko",
+        "anna-khmil",
+        "teodor-kra",
+        "elena-cupyn",
+        "mikhail-khmil",
+        "elena-khmil"
+      ],
+      "placeIds": [
+        "bolokhov"
+      ],
+      "new": true
+    },
+    {
+      "id": "dur-agatha-mar-1829",
+      "title": "Возможный первый брак Агафии Птичин",
+      "branches": [
+        "dur"
+      ],
+      "yearLabel": "17.11.1829",
+      "archive": "ДАІФО / FamilySearch",
+      "citation": "631-14-163, DGS 125270344, кадр 25",
+      "summary": "Joannes, сын Alexij Kucijow? (24 года), и Agatha, дочь Michaelij Ptyczyn (15 лет), впервые вступают в брак; дома 28 и 34. Возможно, это Агафия из нашей ветки. Установление смерти первого мужа или второго венчания необходимо для доказательства.",
+      "transcription": "Joannes, сын Alexij Kucijow? (24 года), и Agatha, дочь Michaelij Ptyczyn (15 лет), впервые вступают в брак; дома 28 и 34. Возможно, это Агафия из нашей ветки. Установление смерти первого мужа или второго венчания необходимо для доказательства.",
+      "status": "probable",
+      "type": "metric",
+      "links": [
+        {
+          "label": "Оригинал / источник",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-37YR-49Q3-QC?view=explore&groupId=TH-7732-159780-325979-80&lang=en"
+        }
+      ],
+      "personIds": [
+        "agafiya-pil"
+      ],
+      "placeIds": [
+        "zavadka"
+      ],
+      "new": true
+    },
+    {
+      "id": "dur-fasia-1820",
+      "title": "Фасия Завадки, 19.03.1820",
+      "branches": [
+        "dur"
+      ],
+      "yearLabel": "19.03.1820",
+      "archive": "ЦДІАЛ",
+      "citation": "Ф. 146, оп. 19, д. 3828, 24 л., 26 цифровых страниц",
+      "summary": "Просмотрены все 26 страниц и три списка домохозяев. Дом №34 — Михаил Ptyczyn, №9 — Панко Шавранский, №18 — Михаил Бегун, №106 — Иван Маничин, №111 — Матвей Дурыба. Совпадения домов и фамилий перспективны, но не доказывают родство.",
+      "transcription": "Просмотрены все 26 страниц и три списка домохозяев. Дом №34 — Михаил Ptyczyn, №9 — Панко Шавранский, №18 — Михаил Бегун, №106 — Иван Маничин, №111 — Матвей Дурыба. Совпадения домов и фамилий перспективны, но не доказывают родство.",
+      "status": "documented",
+      "type": "revision",
+      "links": [
+        {
+          "label": "Оригинал / источник",
+          "url": "https://commons.wikimedia.org/wiki/File:ЦДІАЛ_146-19-3828._1820._Фасія_с._Завадка.pdf"
+        }
+      ],
+      "personIds": [],
+      "placeIds": [
+        "zavadka"
+      ],
+      "new": true
+    },
+    {
       "id": "mik-rev-1835",
       "title": "VIII ревизия села Волошково, 1835",
       "type": "revision",
@@ -7256,413 +7663,6 @@
         "filipp-mya"
       ],
       "placeIds": [],
-      "new": true
-    },
-    {
-      "id": "dur-fasia-1820",
-      "title": "Фасия Завадки, 19.03.1820",
-      "branches": [
-        "dur"
-      ],
-      "yearLabel": "19.03.1820",
-      "archive": "ЦДІАЛ",
-      "citation": "Ф. 146, оп. 19, д. 3828, 24 л., 26 цифровых страниц",
-      "summary": "Просмотрены все 26 страниц и три списка домохозяев. Дом №34 — Михаил Ptyczyn, №9 — Панко Шавранский, №18 — Михаил Бегун, №106 — Иван Маничин, №111 — Матвей Дурыба. Совпадения домов и фамилий перспективны, но не доказывают родство.",
-      "transcription": "Просмотрены все 26 страниц и три списка домохозяев. Дом №34 — Михаил Ptyczyn, №9 — Панко Шавранский, №18 — Михаил Бегун, №106 — Иван Маничин, №111 — Матвей Дурыба. Совпадения домов и фамилий перспективны, но не доказывают родство.",
-      "status": "documented",
-      "type": "revision",
-      "links": [
-        {
-          "label": "Оригинал / источник",
-          "url": "https://commons.wikimedia.org/wiki/File:ЦДІАЛ_146-19-3828._1820._Фасія_с._Завадка.pdf"
-        }
-      ],
-      "personIds": [],
-      "placeIds": [
-        "zavadka"
-      ],
-      "new": true
-    },
-    {
-      "id": "dur-agatha-mar-1829",
-      "title": "Возможный первый брак Агафии Птичин",
-      "branches": [
-        "dur"
-      ],
-      "yearLabel": "17.11.1829",
-      "archive": "ДАІФО / FamilySearch",
-      "citation": "631-14-163, DGS 125270344, кадр 25",
-      "summary": "Joannes, сын Alexij Kucijow? (24 года), и Agatha, дочь Michaelij Ptyczyn (15 лет), впервые вступают в брак; дома 28 и 34. Возможно, это Агафия из нашей ветки. Установление смерти первого мужа или второго венчания необходимо для доказательства.",
-      "transcription": "Joannes, сын Alexij Kucijow? (24 года), и Agatha, дочь Michaelij Ptyczyn (15 лет), впервые вступают в брак; дома 28 и 34. Возможно, это Агафия из нашей ветки. Установление смерти первого мужа или второго венчания необходимо для доказательства.",
-      "status": "probable",
-      "type": "metric",
-      "links": [
-        {
-          "label": "Оригинал / источник",
-          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-37YR-49Q3-QC?view=explore&groupId=TH-7732-159780-325979-80&lang=en"
-        }
-      ],
-      "personIds": [
-        "agafiya-pil"
-      ],
-      "placeIds": [
-        "zavadka"
-      ],
-      "new": true
-    },
-    {
-      "id": "kra-ivan-birth-1907",
-      "title": "Рождение Ивана Кравчука",
-      "branches": [
-        "kra"
-      ],
-      "yearLabel": "16.02.1907",
-      "archive": "ДАІФО / FamilySearch",
-      "citation": "631-13-90, DGS 124413509, кадр 123, №9",
-      "summary": "Болохов, дом №28. Joannes, отец Georgius Krawczuk, сын Theodorus и Irena Cuipyn; мать Anna, дочь Michael Chmylak и Helena. Родной брат Михаила (1903).",
-      "transcription": "Болохов, дом №28. Joannes, отец Georgius Krawczuk, сын Theodorus и Irena Cuipyn; мать Anna, дочь Michael Chmylak и Helena. Родной брат Михаила (1903).",
-      "status": "documented",
-      "type": "metric",
-      "links": [
-        {
-          "label": "Оригинал / источник",
-          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-H7RK-KSZZ-Z?view=explore&groupId=TH-7718-158089-63263-36&lang=en"
-        }
-      ],
-      "personIds": [
-        "ivan-krav",
-        "yurko",
-        "anna-khmil",
-        "teodor-kra",
-        "elena-cupyn",
-        "mikhail-khmil",
-        "elena-khmil"
-      ],
-      "placeIds": [
-        "bolokhov"
-      ],
-      "new": true
-    },
-    {
-      "id": "kra-kateryna-1912",
-      "title": "Рождение Екатерины Садулы",
-      "branches": [
-        "kra"
-      ],
-      "yearLabel": "27.12.1912",
-      "archive": "ДАІФО / FamilySearch",
-      "citation": "631-13-93а, DGS 124414585, кадр 24, №109",
-      "summary": "Завадка, дом №212. Родилась 27.12, крещена 30.12. Romanus Sadula сын Philippi и Catharinae Bihun; Anna дочь Georgii Curij и Irenae Tychan. Земледельцы. Кумовья: Joannes Melnyk и Anastasia, супруга Joannis Duryba.",
-      "transcription": "Завадка, дом №212. Родилась 27.12, крещена 30.12. Romanus Sadula сын Philippi и Catharinae Bihun; Anna дочь Georgii Curij и Irenae Tychan. Земледельцы. Кумовья: Joannes Melnyk и Anastasia, супруга Joannis Duryba.",
-      "status": "documented",
-      "type": "metric",
-      "links": [
-        {
-          "label": "Оригинал / источник",
-          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-37RV-GTFZ-B?view=explore&groupId=TH-7718-158089-92829-69&lang=en"
-        }
-      ],
-      "personIds": [
-        "kateryna-sadula",
-        "roman-sadula",
-        "anna-curij",
-        "philip-sadula",
-        "catharina-bihun-sadula",
-        "georg-curij",
-        "irena-tychan"
-      ],
-      "placeIds": [
-        "zavadka"
-      ],
-      "new": true
-    },
-    {
-      "id": "kra-mykhailo-mar-1928",
-      "title": "Брак Михаила Кравчука и Анастасии Дурыбы",
-      "branches": [
-        "kra"
-      ],
-      "yearLabel": "14.02.1928",
-      "archive": "ДАІФО / FamilySearch",
-      "citation": "631-13-94, DGS 124413565, кадр 157, №6",
-      "summary": "Жених Михаил Кравчук, 24, сын Юрка и Анны Хмиляк, Болохов, дом №28. Невеста Анастасия Дурыба, 21, дочь Теодора Дурыбы и Параскевы Манич, Завадка, дом №124. Оба греко-католики, земледельцы, первый брак.",
-      "transcription": "Жених Михаил Кравчук, 24, сын Юрка и Анны Хмиляк, Болохов, дом №28. Невеста Анастасия Дурыба, 21, дочь Теодора Дурыбы и Параскевы Манич, Завадка, дом №124. Оба греко-католики, земледельцы, первый брак.",
-      "status": "documented",
-      "type": "metric",
-      "links": [
-        {
-          "label": "Оригинал / источник",
-          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-37RV-GR6J-T?view=explore&groupId=TH-7718-158089-64561-85&lang=en"
-        }
-      ],
-      "personIds": [
-        "mykhailo",
-        "anastasia-dur",
-        "yurko",
-        "anna-khmil",
-        "teodor-dur",
-        "paraskeva-man"
-      ],
-      "placeIds": [
-        "bolokhov",
-        "zavadka"
-      ],
-      "new": true
-    },
-    {
-      "id": "kra-kateryna-obit-1990",
-      "title": "Некролог Екатерины Кравчук",
-      "branches": [
-        "kra"
-      ],
-      "yearLabel": "08.08.1990",
-      "archive": "Свобода",
-      "citation": "№150, стр. 4",
-      "summary": "Умерла 22 июня 1990 года в Уилмингтоне; уроженка Завадки Калушского повета, 1912 года рождения; член Украинского народного союза с 1949. Муж Иван и четверо сыновей. Совпадение с метрической записью и браком очень убедительно. Год вступления не равнозначен году иммиграции.",
-      "transcription": "Умерла 22 июня 1990 года в Уилмингтоне; уроженка Завадки Калушского повета, 1912 года рождения; член Украинского народного союза с 1949. Муж Иван и четверо сыновей. Совпадение с метрической записью и браком очень убедительно. Год вступления не равнозначен году иммиграции.",
-      "status": "documented",
-      "type": "other",
-      "links": [
-        {
-          "label": "Оригинал / источник",
-          "url": "https://archive.svoboda-news.com/wp-content/uploads/Svoboda-1990-150.pdf#page=4"
-        }
-      ],
-      "personIds": [
-        "kateryna-sadula",
-        "ivan-krav",
-        "george-us-kra"
-      ],
-      "placeIds": [],
-      "new": true
-    },
-    {
-      "id": "kra-de-cemetery",
-      "title": "Реестр кладбища Cathedral Cemetery",
-      "branches": [
-        "kra"
-      ],
-      "yearLabel": "1990–1992",
-      "archive": "Catholic Cemeteries, Inc. / Interment",
-      "citation": "Уилмингтон, Делавэр; секция L, блок 7, участок 6",
-      "summary": "John Krawczuk (16.02.1907–11.12.1992) и Kateryna Krawczuk (ум. 22.06.1990) погребены рядом. Полная дата Ивана совпадает с метрикой Болохова.",
-      "transcription": "John Krawczuk (16.02.1907–11.12.1992) и Kateryna Krawczuk (ум. 22.06.1990) погребены рядом. Полная дата Ивана совпадает с метрикой Болохова.",
-      "status": "documented",
-      "type": "other",
-      "links": [
-        {
-          "label": "Оригинал / источник",
-          "url": "https://interment.net/data/us/de/newcastle/cathedral-cemetery/records-kor-kzy.htm"
-        }
-      ],
-      "personIds": [
-        "ivan-krav",
-        "kateryna-sadula"
-      ],
-      "placeIds": [],
-      "new": true
-    },
-    {
-      "id": "kra-yuri-obit-2016",
-      "title": "Некролог Юрия (George) Кравчука",
-      "branches": [
-        "kra"
-      ],
-      "yearLabel": "02.10.2016",
-      "archive": "The News Journal",
-      "citation": "Wilmington, Delaware; 02.10.2016",
-      "summary": "George Krawczuk, уроженец Украины, родился 16.02.1933, умер 28.09.2016. Эмигрировал с родителями, жил в Делавэре, неоднократно посещал Украину. Совпадение семьи очень вероятно; первичный документ о рождении не найден.",
-      "transcription": "George Krawczuk, уроженец Украины, родился 16.02.1933, умер 28.09.2016. Эмигрировал с родителями, жил в Делавэре, неоднократно посещал Украину. Совпадение семьи очень вероятно; первичный документ о рождении не найден.",
-      "status": "probable",
-      "type": "other",
-      "links": [
-        {
-          "label": "Оригинал / источник",
-          "url": "https://www.legacy.com/us/obituaries/delawareonline/name/george-krawczuk-obituary?id=14878358"
-        }
-      ],
-      "personIds": [
-        "george-us-kra"
-      ],
-      "placeIds": [],
-      "new": true
-    },
-    {
-      "id": "kra-yuri-letter-2010",
-      "title": "Письмо Юрия Кравчука в газете «Свобода»",
-      "branches": [
-        "kra"
-      ],
-      "yearLabel": "25.06.2010",
-      "archive": "Свобода",
-      "citation": "№26, стр.7",
-      "summary": "Письмо подписано Юрием Кравчуком из Уилмингтона (Делавэр). Имя и город совпадают; это не отдельное доказательство родства.",
-      "transcription": "Письмо подписано Юрием Кравчуком из Уилмингтона (Делавэр). Имя и город совпадают; это не отдельное доказательство родства.",
-      "status": "probable",
-      "type": "other",
-      "links": [
-        {
-          "label": "Оригинал / источник",
-          "url": "https://archive.svoboda-news.com/wp-content/uploads/Svoboda-2010-26.pdf#page=7"
-        }
-      ],
-      "personIds": [
-        "george-us-kra"
-      ],
-      "placeIds": [],
-      "new": true
-    },
-    {
-      "id": "dvi-tobolsk-35-review",
-      "title": "Тобольский архив: проверка дела 35",
-      "branches": [
-        "dvi"
-      ],
-      "yearLabel": "1864–1867",
-      "archive": "Государственный архив в г. Тобольске / FamilySearch",
-      "citation": "Ф.154, оп.25, д.35, DGS 007572418, позиция 4, кадры 368–600",
-      "summary": "Все 233 цифровых кадра просмотрены. Антон Двилис с Саломеей, Вероникой и сёстрами не установлен. Найдены другие Антоны, отличающиеся именованием, составом семьи и назначением. Оригинальные неоцифрованные листы не считались просмотренными.",
-      "transcription": "Все 233 цифровых кадра просмотрены. Антон Двилис с Саломеей, Вероникой и сёстрами не установлен. Найдены другие Антоны, отличающиеся именованием, составом семьи и назначением. Оригинальные неоцифрованные листы не считались просмотренными.",
-      "status": "probable",
-      "type": "research",
-      "links": [
-        {
-          "label": "Оригинал / источник",
-          "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9XS-B37R"
-        },
-        {
-          "label": "Последний кадр дела",
-          "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99XS-B7VB"
-        }
-      ],
-      "personIds": [],
-      "placeIds": [
-        "kaunas"
-      ],
-      "new": true
-    },
-    {
-      "id": "dvi-gato-alphabet-1865",
-      "title": "Алфавит политических преступников, 1865",
-      "branches": [
-        "dvi"
-      ],
-      "yearLabel": "1865",
-      "archive": "ГАТО",
-      "citation": "Ф.3, оп.36, д.313, 233 л.",
-      "summary": "Официальная каталожная карточка. Это перспективное дело для проверки буквы Д (Двилис/Двилев) и С (Сурплис), но сканы пока не прочитаны. Не следует считать результат подтверждённым.",
-      "transcription": "Официальная каталожная карточка. Это перспективное дело для проверки буквы Д (Двилис/Двилев) и С (Сурплис), но сканы пока не прочитаны. Не следует считать результат подтверждённым.",
-      "status": "probable",
-      "type": "research",
-      "links": [
-        {
-          "label": "Оригинал / источник",
-          "url": "https://archtomsk.tomica.ru/object/995886"
-        },
-        {
-          "label": "ГАТО 270-1-1, партия №61",
-          "url": "https://archtomsk.tomica.ru/object/1345058"
-        },
-        {
-          "label": "ГАТО 270-1-5",
-          "url": "https://archtomsk.tomica.ru/object/1345066"
-        }
-      ],
-      "personIds": [],
-      "placeIds": [],
-      "new": true
-    },
-    {
-      "id": "kra-theodor-1903",
-      "title": "Рождение Теодора Кравчука",
-      "branches": [
-        "kra"
-      ],
-      "yearLabel": "22.04.1903",
-      "archive": "ДАІФО / FamilySearch",
-      "citation": "631-13-90, DGS 124413509, кадр106, №11",
-      "summary": "Болохов, дом №28, крещён 24 апреля. Отец Илья, сын Теодора и Ирины Купин, мать Анастасия. Принадлежность к той же семье вероятна по именам родителей; девичья фамилия Анастасии не установлена.",
-      "transcription": "Болохов, дом №28, крещён 24 апреля. Отец Илья, сын Теодора и Ирины Купин, мать Анастасия. Принадлежность к той же семье вероятна по именам родителей; девичья фамилия Анастасии не установлена.",
-      "status": "documented",
-      "type": "metric",
-      "links": [
-        {
-          "label": "Оригинал / источник",
-          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-37RV-GRD7-D?view=explore&groupId=TH-7718-158089-63263-36&lang=en"
-        }
-      ],
-      "personIds": [
-        "theodor-kra-1903",
-        "elias-kra",
-        "teodor-kra",
-        "elena-cupyn"
-      ],
-      "placeIds": [
-        "bolokhov"
-      ],
-      "new": true
-    },
-    {
-      "id": "kra-yurko-1911",
-      "title": "Рождение Юрия Кравчука (другая линия)",
-      "branches": [
-        "kra"
-      ],
-      "yearLabel": "27.08.1911",
-      "archive": "ДАІФО / FamilySearch",
-      "citation": "631-13-90, DGS 124413509, кадр141, №32",
-      "summary": "Болохов, дом №73. Крещён 2 сентября. Georgius, сын Михаила (сына Теодора и Ирины Купин) и Елены Сенюры (дочери Андрея и Екатерины Садулы). Это отдельный Юрий, не доказанный эмигрант.",
-      "transcription": "Болохов, дом №73. Крещён 2 сентября. Georgius, сын Михаила (сына Теодора и Ирины Купин) и Елены Сенюры (дочери Андрея и Екатерины Садулы). Это отдельный Юрий, не доказанный эмигрант.",
-      "status": "documented",
-      "type": "metric",
-      "links": [
-        {
-          "label": "Оригинал / источник",
-          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-M7RV-K99C-R2?view=explore&groupId=TH-7718-158089-63263-36&lang=en"
-        }
-      ],
-      "personIds": [
-        "yurko-kra-1911",
-        "michael-kra-elder",
-        "helena-seniura",
-        "teodor-kra",
-        "elena-cupyn"
-      ],
-      "placeIds": [
-        "bolokhov"
-      ],
-      "new": true
-    },
-    {
-      "id": "kra-family-1935",
-      "title": "Метрическая запись семьи Ивана и Екатерины, 1935",
-      "branches": [
-        "kra"
-      ],
-      "yearLabel": "1935",
-      "archive": "ДАІФО / FamilySearch",
-      "citation": "631-13-90, DGS 124413509, кадр195, №19",
-      "summary": "Рождение ребёнка подтверждает семейную пару: Иван Кравчук, сын Юрка и Анны Хмиляк, Екатерина Садула, дочь Романа и Анны Цурий, земледельцы Болохова.",
-      "transcription": "Рождение ребёнка подтверждает семейную пару: Иван Кравчук, сын Юрка и Анны Хмиляк, Екатерина Садула, дочь Романа и Анны Цурий, земледельцы Болохова.",
-      "status": "documented",
-      "type": "metric",
-      "links": [
-        {
-          "label": "Оригинал / источник",
-          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-H7RK-KSZZ-L?view=explore&groupId=TH-7718-158089-63263-36&lang=en"
-        }
-      ],
-      "personIds": [
-        "ivan-krav",
-        "kateryna-sadula",
-        "yurko",
-        "anna-khmil",
-        "roman-sadula",
-        "anna-curij"
-      ],
-      "placeIds": [
-        "bolokhov"
-      ],
       "new": true
     }
   ],
