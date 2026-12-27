@@ -22,3 +22,127 @@
 .legend-line.family-line{border-top:3px dotted #597680}
 .legend-line.uncertain{border-top:3px dashed #a26729}
 @media(max-width:720px){.view-tree{max-height:66vh;min-height:260px}}
+
+/* Flexible reading modes and mobile-friendly controls. */
+.tree-heading{display:flex;justify-content:space-between;align-items:end;gap:14px;margin:0 0 17px}
+.tree-heading h1{font:600 clamp(30px,5vw,47px)/1.12 Georgia,serif;margin:5px 0;color:var(--ink)}
+.tree-heading p{margin:8px 0 0;color:var(--muted);max-width:780px}
+.tree-heading .btn{flex-shrink:0}
+.tree-toolbar{display:grid;grid-template-columns:minmax(210px,1.8fr) minmax(85px,.55fr) minmax(150px,1fr) minmax(115px,.65fr) auto;gap:10px;align-items:end}
+.tree-tool{min-width:0;display:grid;gap:5px}
+.tree-tool>label{font-size:12px;color:#51665a;font-weight:650}
+.tree-tool select{width:100%;min-width:0;background:#fff;border:1px solid #c9d2c7;padding:10px 8px;border-radius:9px;font:inherit;color:var(--ink);height:44px}
+.tree-controls{display:flex;gap:6px;flex-wrap:wrap}
+.tree-controls .btn{padding:10px 12px;min-height:44px;white-space:nowrap}
+.zoom-buttons{display:flex;align-items:center;justify-content:space-between;border:1px solid #c9d2c7;background:#fff;border-radius:9px;height:44px;overflow:hidden}
+.zoom-buttons button{width:40px;height:44px;line-height:1;background:transparent;border:0;color:var(--pine);font-size:23px}
+.zoom-buttons button:hover{background:#e2eee5}
+.zoom-buttons span{font-size:14px;font-variant-numeric:tabular-nums;min-width:44px;text-align:center}
+.tree-options{display:flex;align-items:center;justify-content:space-between;gap:10px 20px;flex-wrap:wrap;margin:12px 0}
+.sibling-toggle{display:flex;gap:7px;align-items:center;font-size:14px;font-weight:600}
+.sibling-toggle input{width:18px;height:18px;accent-color:var(--pine)}
+.tree-legend{margin:0;gap:8px 16px}
+.view-tree{height:min(67vh,680px);min-height:300px;max-height:none;overflow:auto;background:radial-gradient(ellipse at 50% 20%,#fffdf9 40%,#f4f3ec);touch-action:pan-x pan-y;cursor:grab;scrollbar-color:#97ab9e #eee}
+.view-tree.panning{cursor:grabbing;user-select:none}
+.tree-surface{margin:auto;min-width:0;min-height:0}
+.tree-node-wrap{position:absolute;width:218px;height:86px}
+.tree-card{position:relative;inset:auto;width:218px;height:86px;border-left:5px solid var(--branch,#8da597);background:#fffdf9;cursor:pointer}
+.tree-card .tree-name{font-size:14px;line-height:1.25}
+.tree-card .tree-date{font-size:12px}
+.sibling-badge{position:absolute;right:4px;bottom:-9px;min-height:22px;border:1px solid #c4d2c9;background:#f8faf6;color:#4e6757;border-radius:99px;font-size:10px;font-weight:650;line-height:1;padding:4px 8px;z-index:3;cursor:pointer;white-space:nowrap}
+.sibling-badge:hover{background:#dcebdd}
+.tree-sibling{position:absolute;width:168px;height:48px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:2px;background:#f0f4ee;color:#31483e;border:1px dashed #9bada0;border-left:4px solid #aebcae;text-align:left;border-radius:8px;padding:5px 9px;cursor:pointer}
+.tree-sibling.uncertain{border-color:#b07841;background:#f8f0e3}
+.tree-sibling span{font-size:12px;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.tree-sibling small{font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.fan-chart{display:block;overflow:visible}
+.fan-cell,.fan-root{cursor:pointer;outline:none}
+.fan-cell path{stroke:#fffdf9;stroke-width:1.5;transition:filter .15s,stroke .15s}
+.fan-cell.family-line path{stroke:#778a88;stroke-dasharray:3 3;stroke-width:1}
+.fan-cell.uncertain path{stroke:#a26729;stroke-dasharray:5 3;stroke-width:1.5}
+.fan-cell:hover path,.fan-cell:focus-visible path{filter:brightness(.92);stroke:#284e3e;stroke-width:2.5}
+.fan-label{pointer-events:none;fill:#30453c;font-family:Georgia,serif}
+.fan-root circle{fill:#fffefa;stroke:#b7c3b9;stroke-width:2}
+.fan-root:focus-visible circle,.fan-root:hover circle{stroke:#285b48;stroke-width:4}
+.fan-root text{fill:#2b493b;pointer-events:none}
+.fan-initial{font:600 24px Georgia,serif}
+.fan-root-name{font-size:12px;font-weight:650}
+.fan-root-date{font-size:10px;fill:#65786d!important}
+.tree-hint{margin:9px 0 17px;font-size:13px;color:var(--muted)}
+.side-branches{margin-top:16px}
+.siblings-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.sibling-group{border:1px solid #d5ded3;border-radius:10px;padding:14px;background:#fffdf9}
+.sibling-group>.text-btn{text-align:left;font-size:14px;font-weight:700;line-height:1.4;margin-bottom:8px}
+.sibling-list{display:grid;gap:5px}
+.sibling-person{display:flex;gap:9px;align-items:center;border:0;background:#f3f5ef;color:var(--ink);padding:9px;border-radius:7px;text-align:left;width:100%;min-height:48px}
+.sibling-person:hover{background:#e2eee5}
+.sibling-person .avatar{width:30px;height:30px;font-size:11px;flex-shrink:0}
+.sibling-person b{display:block;font-size:13px}
+.sibling-person small{display:block;font-size:11px;color:var(--muted);margin-top:3px}
+dialog.person-sheet{position:fixed;inset:0 0 0 auto;margin:0;width:min(470px,100vw);height:100dvh;max-height:none;max-width:none;border-radius:16px 0 0 16px}
+dialog.person-sheet .dialog-shell{height:100dvh;max-height:none;padding:26px}
+dialog.person-sheet::backdrop{background:#1a30253a;backdrop-filter:none}
+@media(min-width:1051px){.tree-toolbar:has(.tree-controls){grid-template-columns:minmax(210px,1.8fr) minmax(90px,.55fr) minmax(155px,1fr) minmax(115px,.65fr) auto}}
+@media(max-width:1050px){.tree-toolbar{grid-template-columns:repeat(4,minmax(0,1fr))}.root-tool{grid-column:span 2}.mode-tool{grid-column:span 1}.tree-controls{grid-column:span 3;justify-content:end}}
+@media(max-width:720px){
+ body{overflow-x:hidden}
+ main{padding:15px 3.5vw 25px}
+ header{gap:7px;padding:8px 3.5vw}
+ .brand{gap:8px}.brand .mark{width:35px;height:35px}.brand .mark svg{width:27px;height:27px}.brand b{font-size:17px}
+ nav{max-width:100%;flex-basis:100%;gap:3px;scrollbar-width:none}
+ nav::-webkit-scrollbar{display:none}
+ nav button{min-height:40px;padding:8px 11px;font-size:13px}
+ .privacy{display:none}
+ .tree-heading{align-items:flex-start;margin-bottom:12px}.tree-heading h1{font-size:29px}.tree-heading p{font-size:13px;line-height:1.35}.tree-heading .btn{font-size:12px;padding:9px;margin-top:8px}
+ .tree-toolbar{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .root-tool,.tree-controls{grid-column:1/-1}
+ .mode-tool{grid-column:span 1}.zoom-tool{grid-column:1/-1;grid-template-columns:auto 1fr;align-items:center}
+ .zoom-buttons{justify-content:space-between}.zoom-buttons button{width:52px}
+ .tree-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ .tree-controls .btn{font-size:12px;padding:9px 4px;min-height:42px}
+ .tree-options{margin:10px 0;gap:8px}
+ .tree-legend{font-size:11px;gap:5px 10px}.legend-line{width:17px}
+ .sibling-toggle{font-size:12px}
+ .view-tree{height:59dvh;min-height:320px;border-radius:10px;max-width:100%}
+ .tree-hint{font-size:12px}
+ .side-branches{padding:13px}.side-branches .sectionhead h2{font-size:20px}
+ .siblings-grid{grid-template-columns:1fr}
+ .sibling-badge{font-size:11px;min-height:26px}
+ dialog.person-sheet{inset:auto 0 0 0;width:100%;height:auto;max-height:88dvh;border-radius:17px 17px 0 0}
+ dialog.person-sheet .dialog-shell{height:auto;max-height:88dvh;padding:20px 17px}
+ dialog .relative,dialog .source{min-height:44px}
+}
+.map-filter{display:flex;align-items:center;gap:12px;margin:12px 0 16px}.map-filter select{min-width:220px;max-width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;background:#fff;font:inherit;color:var(--ink)}
+.places-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(270px,1fr);gap:16px;align-items:start}
+.map-canvas{border:1px solid #d5dad3;border-radius:12px;padding:12px;background:#fffdf9;overflow:hidden}
+.map-canvas svg{width:100%;height:auto;display:block;border-radius:9px}
+.map-canvas p{margin:8px 0 0}
+.map-point{cursor:pointer;outline:none}
+.map-point circle{fill:#285b48;stroke:#fffdf9;stroke-width:2}
+.map-point.active circle,.map-point:hover circle,.map-point:focus-visible circle{fill:#af7b3b;stroke:#fffdf9;stroke-width:3}
+.map-point text{font:600 16px system-ui;paint-order:stroke;stroke:#f3f5ef;stroke-width:4;stroke-linejoin:round;fill:var(--ink)}
+.map-detail{border:1px solid var(--line);background:#fffdf9;border-radius:12px;padding:18px}
+.map-detail h2{margin:5px 0 8px;font:600 25px Georgia,serif}.map-detail p{font-size:14px;line-height:1.55}.map-detail h3{margin:14px 0 8px}
+.map-place-list{display:flex;flex-wrap:wrap;gap:6px;max-height:300px;overflow:auto}
+.place-option{background:#edf1eb;color:var(--ink);border:1px solid #d4dfd6;border-radius:30px;font-size:12px;padding:8px 11px;text-align:left;min-height:35px}
+.place-option.selected,.place-option:hover{background:#d7e8d9;color:#214737;border-color:#789984}
+.map-routes{margin:18px 0}.map-routes details{border-top:1px solid var(--line);padding:13px 0}.map-routes summary{font-weight:650;cursor:pointer}.map-routes p{color:var(--muted);font-size:14px;line-height:1.5}
+@media(max-width:720px){.places-layout{grid-template-columns:1fr}.map-filter select{min-width:0;flex:1}.map-canvas{padding:8px}.map-place-list{max-height:225px}.place-option{min-height:44px}.map-filter label{flex-shrink:0}}
+.mobile-tree-actions{display:none}
+@media(max-width:720px){
+ .tree-heading{margin:0 0 10px}.tree-heading .eyebrow,.tree-heading p,.tree-heading>.btn{display:none}.tree-heading h1{margin:0;font-size:27px}
+ .mobile-tree-actions{display:flex;align-items:center;gap:4px;margin:6px 0 9px;padding:4px;background:#fffdf9;border:1px solid #d5ded3;border-radius:10px}
+ .mobile-tree-actions button{background:#edf1eb;color:var(--ink);border:0;border-radius:7px;min-height:42px;padding:8px 10px;font-size:12px;font-weight:650;flex:0 0 auto}
+ .mobile-tree-actions button:first-child,.mobile-tree-actions button:nth-child(3){font-size:21px;min-width:40px;padding:4px 8px}
+ .mobile-tree-actions span{font-size:12px;min-width:38px;text-align:center}
+ #mobile-settings{margin-left:auto}
+ .tree-toolbar:not(.expanded) .root-tool,.tree-toolbar:not(.expanded) .zoom-tool,.tree-toolbar:not(.expanded) .tree-controls{display:none}
+ .tree-toolbar .tree-tool label{font-size:11px}
+ .tree-tool select{height:41px;font-size:14px}
+ .tree-toolbar:not(.expanded){gap:6px}
+ .tree-options{margin:9px 0;gap:7px}
+ .tree-legend{font-size:10px;gap:5px 8px}
+ .view-tree{height:59dvh;min-height:300px}
+}
+/* Prevent the root card bottom from clipping on very shallow diagrams. */
+.tree-surface{position:relative}
